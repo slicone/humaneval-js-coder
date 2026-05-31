@@ -1,0 +1,21 @@
+//Write a function that takes a string and returns true if the string
+// length is a prime number or false otherwise
+// Examples
+// >>> prime_length("Hello")
+// true
+// >>> prime_length("abcdcba")
+// true
+// >>> prime_length("kittens")
+// true
+// >>> prime_length("orange")
+// false
+function prime_length(string){
+
+    let length = string.length;
+    for(let i=2;i<=length/2;i++){
+        if(length%i===0){
+            return false;
+        }
+    }
+    return true;
+}
